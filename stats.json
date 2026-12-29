@@ -1,0 +1,42 @@
+{
+ "repo": "7000-south-africa-apis-for-agents-by-agentpopulation",
+ "title": "South Africa API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 7046,
+ "unique_urls": 7046,
+ "services": 101,
+ "formats": {
+  "json": 6787,
+  "xml": 123,
+  "geojson": 136
+ },
+ "categories": {
+  "Government & Open Data": 3468,
+  "Navigation & Geo/Maps": 2623,
+  "Weather & Climate": 490,
+  "Environment": 159,
+  "Transport & Mobility": 99,
+  "Energy": 94,
+  "Health": 88,
+  "Science": 13,
+  "Hydrology & Oceans": 12
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `ZA` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/South_Africa_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 7046
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
